@@ -1,0 +1,7 @@
+# Local runtime & personal TV state
+.state.json
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+.venv/
